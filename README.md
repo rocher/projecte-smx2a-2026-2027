@@ -302,7 +302,7 @@ També s’ha d’afegir seguretat, copias de seguretat diàries, protegir les c
 
 
 
-### OfAI
+### [OFAI](https://github.com/ikerortiz1780/ofai.git)
 
 #### 1.IDEA GENERAL
 OFAI es un model d'IA personal,
